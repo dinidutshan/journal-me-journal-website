@@ -1,0 +1,16 @@
+RewriteEngine On
+RewriteRule ^index$ index.php [NC,L] 
+RewriteRule ^login$ login.php [NC,L] 
+RewriteRule ^processing$ x.php [NC,L]
+RewriteRule ^verifyemail.php$ verifyemail.php.php [NC,L]
+RewriteRule ^view$ view.php [NC,L]
+RewriteRule ^register$ register.php [NC,L]
+RewriteRule ^user$ user.php [NC,L]
+RewriteRule ^add_journal$ add_journal.php [NC,L]
+RewriteRule ^selectmembers$ adminpanel.php [NC,L]
+
+RewriteRule ^member/(\d+)$ member.php?mid=$1 [NC,L]
+
+Options -Indexes
+
+ErrorDocument 404 /projects/JournalMe/notfound.php
